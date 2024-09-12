@@ -35,7 +35,7 @@ function K_Newton = glqrc_CG(K,P,X,R,grad_K,ES,S_M,Proj)
         % Negative Curvature Test
         inner = H(:)'*P_K(:);
         if (inner <= 0) && (k == 0)
-            K_Newton = -grad_L;
+            K_Newton = -grad_K;
             if disp_msgs
                 disp('Negative curvature. Stopping CG.')
             end
