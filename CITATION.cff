@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "HighOrder-LQR-Consensus"
+type: software
+license: BSD-3-Clause
+repository-code: "https://github.com/ptrindade-research/HighOrder-LQR-Consensus"
+authors:
+  - family-names: Trindade
+    given-names: Pedro
+    orcid: "https://orcid.org/0000-0003-1126-1188"
+preferred-citation:
+  type: article
+  title: "High-order consensus: Optimal controller design"
+  authors:
+    - family-names: Trindade
+      given-names: Pedro
+      orcid: "https://orcid.org/0000-0003-1126-1188"
+    - family-names: Batista
+      given-names: Pedro
+    - family-names: Cunha
+      given-names: Rita
+  journal: "European Journal of Control"
+  volume: 83
+  start: "101227"
+  year: 2025
+  doi: "10.1016/j.ejcon.2025.101227"
